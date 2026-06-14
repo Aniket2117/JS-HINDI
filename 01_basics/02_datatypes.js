@@ -18,4 +18,4 @@ console.log(typeof null);//object
 6 undefined => the values are not defined yet
 7 symbol => unique
 8 object
-*/
+*/      
